@@ -1,0 +1,2 @@
+#!/bin/sh
+echo QUARTZ-DUPLICATE-D-0000
